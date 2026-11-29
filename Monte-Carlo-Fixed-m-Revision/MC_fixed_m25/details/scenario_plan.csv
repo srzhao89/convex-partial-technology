@@ -1,0 +1,25 @@
+"cell_id","block","dgp","n","delta","tau","specification","alpha","m","contamination","epsilon","label","interpretation","data_group"
+1,"core","controlled",82,-0.5,NA,"m",0.95,25,"none",0,"m=25; delta=-0.5","null",1
+2,"core","controlled",82,0,NA,"m",0.95,25,"none",0,"m=25; delta=0","null",2
+3,"core","controlled",82,0.25,NA,"m",0.95,25,"none",0,"m=25; delta=0.25","alternative",3
+4,"core","controlled",82,0.75,NA,"m",0.95,25,"none",0,"m=25; delta=0.75","alternative",4
+5,"core","controlled",200,-0.5,NA,"m",0.95,25,"none",0,"m=25; delta=-0.5","null",5
+6,"core","controlled",200,0,NA,"m",0.95,25,"none",0,"m=25; delta=0","null",6
+7,"core","controlled",200,0.25,NA,"m",0.95,25,"none",0,"m=25; delta=0.25","alternative",7
+8,"core","controlled",200,0.75,NA,"m",0.95,25,"none",0,"m=25; delta=0.75","alternative",8
+9,"m_sensitivity","controlled",82,0,NA,"m",0.95,15,"none",0,"m=15; delta=0","null",2
+10,"m_sensitivity","controlled",82,0,NA,"m",0.95,35,"none",0,"m=35; delta=0","null",2
+11,"m_sensitivity","controlled",82,0.75,NA,"m",0.95,15,"none",0,"m=15; delta=0.75","alternative",4
+12,"m_sensitivity","controlled",82,0.75,NA,"m",0.95,35,"none",0,"m=35; delta=0.75","alternative",4
+13,"alpha_comparator","controlled",82,0,NA,"alpha",0.9,25,"none",0,"alpha=0.9; delta=0","null",2
+14,"alpha_comparator","controlled",82,0,NA,"alpha",0.95,25,"none",0,"alpha=0.95; delta=0","null",2
+15,"alpha_comparator","controlled",82,0,NA,"alpha",0.975,25,"none",0,"alpha=0.975; delta=0","null",2
+16,"alpha_comparator","controlled",82,0.75,NA,"alpha",0.9,25,"none",0,"alpha=0.9; delta=0.75","alternative",4
+17,"alpha_comparator","controlled",82,0.75,NA,"alpha",0.95,25,"none",0,"alpha=0.95; delta=0.75","alternative",4
+18,"alpha_comparator","controlled",82,0.75,NA,"alpha",0.975,25,"none",0,"alpha=0.975; delta=0.75","alternative",4
+19,"contamination","controlled",82,0,NA,"m",0.95,25,"efficient",0.05,"efficient contamination; delta=0","diagnostic",2
+20,"contamination","controlled",82,0,NA,"m",0.95,25,"inefficient",0.05,"inefficient contamination; delta=0","diagnostic",2
+21,"contamination","controlled",82,0.75,NA,"m",0.95,25,"efficient",0.05,"efficient contamination; delta=0.75","diagnostic",4
+22,"contamination","controlled",82,0.75,NA,"m",0.95,25,"inefficient",0.05,"inefficient contamination; delta=0.75","diagnostic",4
+23,"three_input","three_input",82,NA,1,"m",0.95,25,"none",0,"Three inputs; tau=1","diagnostic",9
+24,"three_input","three_input",82,NA,1.3,"m",0.95,25,"none",0,"Three inputs; tau=1.3","diagnostic",10

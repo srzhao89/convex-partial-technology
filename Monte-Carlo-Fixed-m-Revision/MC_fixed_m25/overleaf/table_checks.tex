@@ -1,0 +1,37 @@
+\begin{table}[htbp]
+\centering
+\small
+\setlength{\tabcolsep}{4pt}
+\caption{Tuning comparisons and robustness diagnostics.}
+\label{tab:mc-checks}
+\begin{tabular}{lrcr}
+\hline
+Scenario & $n$ & Rejection \% [CI] & $F$ \\
+\hline
+\multicolumn{4}{l}{\textit{Order-$m$ sensitivity}} \\
+$m=15$, $\delta=0$ & 82 & 1.9 [1.2, 2.9] & 0 \\
+$m=35$, $\delta=0$ & 82 & 13.6 [11.6, 15.9] & 0 \\
+$m=15$, $\delta=0.75$ & 82 & 23.1 [20.6, 25.8] & 0 \\
+$m=35$, $\delta=0.75$ & 82 & 54.8 [51.7, 57.9] & 0 \\
+\multicolumn{4}{l}{\textit{Order-$\alpha$ comparators}} \\
+$\alpha=0.9$, $\delta=0$ & 82 & 16.7 [14.5, 19.1] & 0 \\
+$\alpha=0.95$, $\delta=0$ & 82 & 32.5 [29.7, 35.5] & 0 \\
+$\alpha=0.975$, $\delta=0$ & 82 & 58.7 [55.6, 61.7] & 0 \\
+$\alpha=0.9$, $\delta=0.75$ & 82 & 23.8 [21.3, 26.5] & 0 \\
+$\alpha=0.95$, $\delta=0.75$ & 82 & 53.6 [50.5, 56.7] & 0 \\
+$\alpha=0.975$, $\delta=0.75$ & 82 & 87.2 [85.0, 89.1] & 0 \\
+\multicolumn{4}{l}{\textit{Contamination: fixed $m=25$}} \\
+Efficient outliers (5\%), $\delta=0$ & 82 & 53.1 [50.0, 56.2] & 0 \\
+Inefficient outliers (5\%), $\delta=0$ & 82 & 5.6 [4.3, 7.2] & 0 \\
+Efficient outliers (5\%), $\delta=0.75$ & 82 & 58.7 [55.6, 61.7] & 0 \\
+Inefficient outliers (5\%), $\delta=0.75$ & 82 & 34.4 [31.5, 37.4] & 0 \\
+\multicolumn{4}{l}{\textit{Three inputs: fixed $m=25$}} \\
+$N=3$, $\tau=1$ & 82 & 0.0 [0.0, 0.4] & 0 \\
+$N=3$, $\tau=1.3$ & 82 & 1.1 [0.6, 2.0] & 0 \\
+\hline
+\end{tabular}
+\par\smallskip
+\begin{minipage}{0.98\linewidth}\footnotesize
+Rejection percentages at the nominal 5\% level; brackets give 95\% Wilson Monte Carlo intervals among valid tests. $F$ counts attempted tests without a valid statistic and p-value. $R=1000$ datasets and $B=1000$ bootstrap draws per comparison; \texttt{np} 0.80.1. NA denotes unavailable results. Failure bounds, bias, and results at 1\% and 10\% are retained in the detailed CSV. The order-$\alpha$ rows assess the original comparison and do not assume that its calibration is valid. Clean controlled rows with $\delta=0$ are benchmark-equality nulls. Contamination and three-input rows are rejection-rate diagnostics, not automatically size or power experiments.
+\end{minipage}
+\end{table}

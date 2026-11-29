@@ -1,0 +1,25 @@
+\begin{table}[htbp]
+\centering
+\small
+\setlength{\tabcolsep}{4pt}
+\caption{Fresh Monte Carlo assessment of fixed $m=25$: rejection frequencies and estimation error.}
+\label{tab:mc-main}
+\begin{tabular}{rrcrrr}
+\hline
+$n$ & $\delta$ & Rejection \% [CI] & $F$ & RMSE$_{nc}$ & RMSE$_c$ \\
+\hline
+82 & -0.5 & 2.8 [1.9, 4.0] & 0 & 0.0402 & 0.0322 \\
+82 & 0 & 6.9 [5.5, 8.6] & 0 & 0.0406 & 0.0382 \\
+82 & 0.25 & 12.9 [11.0, 15.1] & 0 & 0.0408 & 0.0262 \\
+82 & 0.75 & 40.1 [37.1, 43.2] & 0 & 0.0417 & 0.0368 \\
+200 & -0.5 & 0.7 [0.3, 1.4] & 0 & 0.0256 & 0.0244 \\
+200 & 0 & 6.9 [5.5, 8.6] & 0 & 0.0259 & 0.0305 \\
+200 & 0.25 & 16.6 [14.4, 19.0] & 0 & 0.0258 & 0.0172 \\
+200 & 0.75 & 75.4 [72.6, 78.0] & 0 & 0.0267 & 0.0279 \\
+\hline
+\end{tabular}
+\par\smallskip
+\begin{minipage}{0.98\linewidth}\footnotesize
+Rejection percentages at the nominal 5\% level; brackets give 95\% Wilson Monte Carlo intervals among valid tests. $F$ counts attempted tests without a valid statistic and p-value. $R=1000$ datasets and $B=1000$ bootstrap draws per comparison; \texttt{np} 0.80.1. NA denotes unavailable results. Failure bounds, bias, and results at 1\% and 10\% are retained in the detailed CSV. Fixed $m=25$ was selected after the preliminary diagnostics and is evaluated here with fresh simulations. In this controlled family, $\delta\leq0$ gives benchmark-equality nulls and $\delta>0$ gives alternatives. RMSE is relative to the corresponding population partial-score target. Alternative rejection rates must be assessed together with null calibration.
+\end{minipage}
+\end{table}

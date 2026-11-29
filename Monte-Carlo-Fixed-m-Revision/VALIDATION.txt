@@ -1,0 +1,60 @@
+VALIDATION RECORD
+=================
+
+Scope
+-----
+This package was prepared using only the manuscript, code and diagnostic
+results supplied in this conversation. Its new 24-cell Monte Carlo study has
+NOT been executed in R in the preparation environment, where R is unavailable.
+No new main-study rejection rates, tables or plots are supplied as results.
+The preliminary numerical evidence is separately identified and unchanged.
+
+Checks completed
+----------------
+1. Read the newly supplied manuscript and its existing Monte Carlo appendix.
+   Replaced the old design and unresolved Li-implementation placeholders in
+   the companion appendix, with disclosure of selection after diagnostics.
+2. Independently reviewed the 24-cell plan and its null/alternative meanings:
+   eight fixed-m25 core, four neighbouring-m, six alpha, four contamination,
+   and two three-input comparisons.
+3. Compared the scoring routines with the previously audited implementation.
+   Controlled/three-input DGPs, weak empirical quantile rank, FDH envelope,
+   one-input lower convex hull, VRS LP, and population-target formulas retain
+   the same mathematics. The direct scorer now calculates only the requested
+   method. The prior supplied successful runs independently verified these
+   score constructions, including VRS comparisons against thousands of LPs.
+4. Reviewed the np 0.80.1 call against the supplied installed source. It uses
+   B and explicit random.seed, including an outer seed before bandwidth
+   selection. It checks the bootstrap count, finite statistics, and the exact
+   exceedance-count p-value convention. No inferential correction is invented.
+5. Reviewed common-data grouping, fresh seed ranges, error retention,
+   Windows checkpoint replacement/recovery and source/settings resume guards.
+   At the default settings, new dataset seeds range from 21,261,104 to
+   30,262,103, and new test seeds from 120,361,104 to 122,662,103. They are
+   separate from the supplied pilot/null-investigation seed schedules.
+6. Checked all R files for balanced delimiters and strings and reviewed the
+   driver/reporting interface. This is a static check, not an R parse or run.
+7. Independently reviewed Wilson intervals, failure bounds, summary means,
+   RMSE definitions, incomplete-run labels and preservation of every planned
+   row. Source review is not end-to-end runtime validation of the new reports.
+8. Compiled the replacement appendix in the manuscript's 11-point article
+   layout, with its preliminary disclosure note. Typesetting-only table
+   fixtures containing NA values also compiled. Those fixtures remain outside
+   the deliverable and are not represented as generated R output.
+
+Local safeguards
+----------------
+The script checks np 0.80.1 and lpSolve, runs deterministic frontier checks,
+and makes a small nine-bootstrap np startup call before the long experiment.
+These checks establish execution prerequisites, not statistical calibration.
+The output records actual versions, source, failures and incomplete work.
+
+Scientific limits
+-----------------
+Fixed m25 was selected after the supplied preliminary null results. Fresh
+samples permit an independent evaluation of that candidate, but neither this
+choice nor the existing evidence guarantees power or robustness. The package
+retains the independent pooled-score bootstrap; it does not establish valid
+handling of paired scores or common frontier estimation. Original alpha and
+proportional-m calibration failures are retained. If the new study fails,
+that result must inform the manuscript rather than trigger selective deletion.
