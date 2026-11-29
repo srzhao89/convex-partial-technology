@@ -1,0 +1,132 @@
+WARNING: unknown option '--no--save--'
+
+WARNING: unknown option '--no--restore--'
+
+
+R version 4.5.2 (2025-10-31) -- "[Not] Part in a Rumble"
+Copyright (C) 2025 The R Foundation for Statistical Computing
+Platform: aarch64-apple-darwin20
+
+R is free software and comes with ABSOLUTELY NO WARRANTY.
+You are welcome to redistribute it under certain conditions.
+Type 'license()' or 'licence()' for distribution details.
+
+  Natural language support but running in an English locale
+
+R is a collaborative project with many contributors.
+Type 'contributors()' for more information and
+'citation()' on how to cite R or R packages in publications.
+
+Type 'demo()' for some demos, 'help()' for on-line help, or
+'help.start()' for an HTML browser interface to help.
+Type 'q()' to quit R.
+
+[Previously saved workspace restored]
+
+> #########################################################################
+> ## Further Improvements of CLTs for Aggregate MPI In the Finite Sample
+> ## Mainly Follow PSZ(2023, Operations Research)
+> ## Author: Shirong Zhao
+> ## Email: shironz@dufe.edu.cn
+> #########################################################################
+> rm(list=ls())
+> #require(rDEA)
+> require(FEAR)
+Loading required package: FEAR
+FEAR (Frontier Efficiency Analysis with R) version 5.0 installed
+Copyright Paul W. Wilson 2026
+  Type "fear.license()" to view the software license for FEAR
+  Type "fear.cite()" to view the proper citation for FEAR
+> library(fdrtool)
+> #source("./Functions/data.crs.R")
+> #source("./Functions/coverage.crs.R")
+> #### Set Seed ####
+> if (exists(".Random.seed")) {
++   save.seed=.Random.seed
++   flag.seed=TRUE
++ } else {
++   flag.seed=FALSE
++ }
+> set.seed(88888888)
+> #########################################
+> ###### Order Alpha
+> f1 = read.delim("./Output/test-convexity-alpha-1986.tex", header = FALSE)[1,]
+> f2 = read.delim("./Output/test-convexity-alpha-1987.tex", header = FALSE)[2,]
+> f3 = read.delim("./Output/test-convexity-alpha-1988.tex", header = FALSE)[3,]
+> f4 = read.delim("./Output/test-convexity-alpha-1989.tex", header = FALSE)[4,]
+> f5 = read.delim("./Output/test-convexity-alpha-1990.tex", header = FALSE)[5,]
+> f6 = read.delim("./Output/test-convexity-alpha-1991.tex", header = FALSE)[6,]
+> f7 = read.delim("./Output/test-convexity-alpha-1992.tex", header = FALSE)[7,]
+> f8 = read.delim("./Output/test-convexity-alpha-1993.tex", header = FALSE)[8,]
+> f9 = read.delim("./Output/test-convexity-alpha-1994.tex", header = FALSE)[9,]
+> f10 = read.delim("./Output/test-convexity-alpha-1995.tex", header = FALSE)[10,]
+> f11 = read.delim("./Output/test-convexity-alpha-1996.tex", header = FALSE)[11,]
+> f12 = read.delim("./Output/test-convexity-alpha-1997.tex", header = FALSE)[12,]
+> f13 = read.delim("./Output/test-convexity-alpha-1998.tex", header = FALSE)[13,]
+> 
+> 
+> tex=rbind(f1, f2, f3, f4,  f5,  f6, f7,  f8, f9,  f10,  f11,  f12, f13)
+> 
+> tex=unlist(tex)
+> print(tex)
+    [,1]                                             
+f1  "  1986 &  1.321 &  1.565 &  2.496 &  0.003 \\\\"
+f2  "  1987 &  1.348 &  1.619 &  3.821 &  0.001 \\\\"
+f3  "  1988 &  1.329 &  1.605 &  2.474 &  0.002 \\\\"
+f4  "  1989 &  1.342 &  1.622 &  2.532 &  0.000 \\\\"
+f5  "  1990 &  1.280 &  1.550 &  2.899 &  0.003 \\\\"
+f6  "  1991 &  1.342 &  1.578 &  1.248 &  0.006 \\\\"
+f7  "  1992 &  1.334 &  1.576 &  2.650 &  0.004 \\\\"
+f8  "  1993 &  1.412 &  1.627 &  0.634 &  0.054 \\\\"
+f9  "  1994 &  1.403 &  1.615 & -0.356 &  0.068 \\\\"
+f10 "  1995 &  1.360 &  1.566 &  1.201 &  0.035 \\\\"
+f11 "  1996 &  1.361 &  1.574 &  0.961 &  0.037 \\\\"
+f12 "  1997 &  1.346 &  1.574 &  1.210 &  0.028 \\\\"
+f13 "  1998 &  1.383 &  1.637 &  9.012 &  0.109 \\\\"
+> 
+> outfile="./Output/test-convexity-alpha-all.tex"
+> write(tex,file=outfile)
+> 
+> 
+> ###### Order M
+> f1 = read.delim("./Output/test-convexity-M-1986.tex", header = FALSE)[1,]
+> f2 = read.delim("./Output/test-convexity-M-1987.tex", header = FALSE)[2,]
+> f3 = read.delim("./Output/test-convexity-M-1988.tex", header = FALSE)[3,]
+> f4 = read.delim("./Output/test-convexity-M-1989.tex", header = FALSE)[4,]
+> f5 = read.delim("./Output/test-convexity-M-1990.tex", header = FALSE)[5,]
+> f6 = read.delim("./Output/test-convexity-M-1991.tex", header = FALSE)[6,]
+> f7 = read.delim("./Output/test-convexity-M-1992.tex", header = FALSE)[7,]
+> f8 = read.delim("./Output/test-convexity-M-1993.tex", header = FALSE)[8,]
+> f9 = read.delim("./Output/test-convexity-M-1994.tex", header = FALSE)[9,]
+> f10 = read.delim("./Output/test-convexity-M-1995.tex", header = FALSE)[10,]
+> f11 = read.delim("./Output/test-convexity-M-1996.tex", header = FALSE)[11,]
+> f12 = read.delim("./Output/test-convexity-M-1997.tex", header = FALSE)[12,]
+> f13 = read.delim("./Output/test-convexity-M-1998.tex", header = FALSE)[13,]
+> 
+> 
+> tex=rbind(f1, f2, f3, f4,  f5,  f6, f7,  f8, f9,  f10,  f11,  f12, f13)
+> 
+> tex=unlist(tex)
+> print(tex)
+    [,1]                                             
+f1  "  1986 &  0.901 &  1.010 &  5.294 &  0.000 \\\\"
+f2  "  1987 &  0.926 &  1.034 &  6.047 &  0.000 \\\\"
+f3  "  1988 &  0.891 &  1.022 &  7.900 &  0.000 \\\\"
+f4  "  1989 &  0.892 &  1.037 &  7.357 &  0.000 \\\\"
+f5  "  1990 &  0.864 &  0.997 &  8.895 &  0.000 \\\\"
+f6  "  1991 &  0.895 &  1.007 &  6.381 &  0.000 \\\\"
+f7  "  1992 &  0.896 &  1.008 &  3.964 &  0.000 \\\\"
+f8  "  1993 &  0.896 &  1.009 &  2.246 &  0.000 \\\\"
+f9  "  1994 &  0.884 &  1.003 &  3.406 &  0.000 \\\\"
+f10 "  1995 &  0.877 &  0.989 &  5.362 &  0.000 \\\\"
+f11 "  1996 &  0.887 &  0.992 &  3.135 &  0.000 \\\\"
+f12 "  1997 &  0.880 &  0.994 &  3.191 &  0.000 \\\\"
+f13 "  1998 &  0.916 &  1.021 &  3.319 &  0.000 \\\\"
+> 
+> outfile="./Output/test-convexity-M-all.tex"
+> write(tex,file=outfile)
+> 
+> 
+> proc.time()
+   user  system elapsed 
+  0.097   0.032   0.131 
