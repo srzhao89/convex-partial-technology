@@ -1,0 +1,15 @@
+table,id,sample_id,n,delta,m,alpha,contamination
+main,1,1,82,-0.5,25,NA,none
+main,2,2,82,0,25,NA,none
+main,3,3,82,0.25,25,NA,none
+main,4,4,82,0.75,25,NA,none
+main,5,5,200,-0.5,25,NA,none
+main,6,6,200,0,25,NA,none
+main,7,7,200,0.25,25,NA,none
+main,8,8,200,0.75,25,NA,none
+checks,9,2,82,0,15,NA,none
+checks,10,2,82,0,35,NA,none
+checks,13,2,82,0,NA,0.90,none
+checks,14,2,82,0,NA,0.95,none
+checks,19,2,82,0,25,NA,efficient
+checks,20,2,82,0,25,NA,inefficient

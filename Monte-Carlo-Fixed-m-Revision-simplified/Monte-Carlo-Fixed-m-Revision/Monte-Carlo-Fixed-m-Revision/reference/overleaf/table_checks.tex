@@ -1,0 +1,33 @@
+\begin{table}[htbp]
+\centering
+\small
+\caption{Selected sensitivity comparisons at $n=82$, starting from the affine model with $\delta=0$.}
+\label{tab:mc-checks}
+\begin{tabular}{lrc}
+\hline
+Scenario & $n$ & Rejection \% [CI] \\
+\hline
+\multicolumn{3}{l}{\textit{Order-$m$ sensitivity}} \\
+\hline
+$m=15$ & 82 & 1.9 [1.2, 2.9] \\
+$m=35$ & 82 & 13.6 [11.6, 15.9] \\
+\hline
+\multicolumn{3}{l}{\textit{Order-$\alpha$ comparisons}} \\
+\hline
+$\alpha=0.9$ & 82 & 16.7 [14.5, 19.1] \\
+$\alpha=0.95$ & 82 & 32.5 [29.7, 35.5] \\
+\hline
+\multicolumn{3}{l}{\textit{Contamination with fixed $m=25$}} \\
+\hline
+Efficient outliers (5\%) & 82 & 53.1 [50.0, 56.2] \\
+Inefficient outliers (5\%) & 82 & 5.6 [4.3, 7.2] \\
+\hline
+\end{tabular}
+\par\smallskip
+\begin{minipage}{0.96\linewidth}\footnotesize
+\textit{Notes.} Rejection frequencies are percentages at the nominal $5\%$ level.
+Brackets give $95\%$ Wilson Monte Carlo intervals.
+Each comparison uses $R=1000$ data sets and $B=1000$ bootstrap draws.
+The uncontaminated cases satisfy population score equality. The contamination cases assess sensitivity to outliers.
+\end{minipage}
+\end{table}
